@@ -1,0 +1,2 @@
+E:\JavascriptProjects\Pescar_Modulo2Integrador\Pescar_Modulo2Integrador\obj\Debug\Pescar_Modulo2Integrador.esproj.CoreCompileInputs.cache
+E:\Documentos\Pescar\Plataforma\FundacionPescar-Proyectos\Modulo2\Pescar_Modulo2Integrador\Pescar_Modulo2Integrador\obj\Debug\Pescar_Modulo2Integrador.esproj.CoreCompileInputs.cache

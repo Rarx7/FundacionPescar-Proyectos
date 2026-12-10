@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Documentos\\Pescar\\Plataforma\\FundacionPescar-Proyectos\\Modulo2\\Pescar_Modulo2Integrador\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF9AA84A-85D9-F3D3-AF86-5E7A6497B0B1}|Pescar_Modulo2Integrador\\Pescar_Modulo2Integrador.esproj|e:\\documentos\\pescar\\plataforma\\fundacionpescar-proyectos\\modulo2\\pescar_modulo2integrador\\pescar_modulo2integrador\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{EF9AA84A-85D9-F3D3-AF86-5E7A6497B0B1}|Pescar_Modulo2Integrador\\Pescar_Modulo2Integrador.esproj|solutionrelative:pescar_modulo2integrador\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "app.js",
+              "DocumentMoniker": "E:\\Documentos\\Pescar\\Plataforma\\FundacionPescar-Proyectos\\Modulo2\\Pescar_Modulo2Integrador\\Pescar_Modulo2Integrador\\app.js",
+              "RelativeDocumentMoniker": "Pescar_Modulo2Integrador\\app.js",
+              "ToolTip": "E:\\Documentos\\Pescar\\Plataforma\\FundacionPescar-Proyectos\\Modulo2\\Pescar_Modulo2Integrador\\Pescar_Modulo2Integrador\\app.js",
+              "RelativeToolTip": "Pescar_Modulo2Integrador\\app.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-09T13:50:46.163Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
